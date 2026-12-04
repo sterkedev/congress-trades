@@ -1,8 +1,28 @@
 {
- "generated_at": "2026-12-03T07:35:22+00:00",
+ "generated_at": "2026-12-04T14:56:44+00:00",
  "window_days": 30,
  "note": "Trades whose filing became public in the window (filed_date). Member party, state and committee seats are in 'members', keyed by trade.member.",
  "members": {
+  "Debbie Dingell": {
+   "bioguide_id": "D000624",
+   "chamber": "House",
+   "in_office": true,
+   "party": "D",
+   "state": "MI",
+   "district": 6,
+   "committees": [
+    "House Committee on Natural Resources",
+    "House Committee on Energy and Commerce"
+   ],
+   "subcommittees": [
+    "House Committee on Natural Resources: Energy and Mineral Resources",
+    "House Committee on Natural Resources: Water, Wildlife and Fisheries",
+    "House Committee on Energy and Commerce: Communications and Technology",
+    "House Committee on Energy and Commerce: Commerce, Manufacturing, and Trade",
+    "House Committee on Energy and Commerce: Health"
+   ],
+   "leadership_roles": []
+  },
   "David McCormick": {
    "bioguide_id": "M001243",
    "chamber": "Senate",
@@ -797,28 +817,30 @@
    "leadership_roles": [
     "Chair, House Committee on Ways and Means: Tax"
    ]
-  },
-  "Robert E. Latta": {
-   "bioguide_id": "L000566",
-   "chamber": "House",
-   "in_office": true,
-   "party": "R",
-   "state": "OH",
-   "district": 5,
-   "committees": [
-    "House Committee on Energy and Commerce"
-   ],
-   "subcommittees": [
-    "House Committee on Energy and Commerce: Energy",
-    "House Committee on Energy and Commerce: Environment",
-    "House Committee on Energy and Commerce: Communications and Technology"
-   ],
-   "leadership_roles": [
-    "Chair, House Committee on Energy and Commerce: Energy"
-   ]
   }
  },
  "trades": [
+  {
+   "id": "a9b58264842d756a",
+   "chamber": "House",
+   "member": "Debbie Dingell",
+   "owner": "Self",
+   "ticker": "KO",
+   "asset": "Coca-Cola Company",
+   "asset_type": "Stock",
+   "transaction": "sell",
+   "transaction_date": "2026-11-23",
+   "notification_date": "2026-11-30",
+   "amount_text": "$15,001 - $50,000",
+   "amount_min": 15001,
+   "amount_max": 50000,
+   "description": null,
+   "filed_date": "2026-12-02",
+   "disclosure_lag_days": 9,
+   "filing_id": "20035601",
+   "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf",
+   "first_seen": "2026-12-04"
+  },
   {
    "id": "4b5f80927ca02098",
    "chamber": "Senate",
@@ -11192,27 +11214,6 @@
    "filing_id": "20035765",
    "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035765.pdf",
    "first_seen": "2026-11-06"
-  },
-  {
-   "id": "082e86a45123e5a5",
-   "chamber": "House",
-   "member": "Robert E. Latta",
-   "owner": "Spouse",
-   "ticker": "FMAO",
-   "asset": "Farmers & Merchants Bancorp, Inc.",
-   "asset_type": "Stock",
-   "transaction": "buy",
-   "transaction_date": "2026-10-20",
-   "notification_date": "2026-10-20",
-   "amount_text": "$1,001 - $15,000",
-   "amount_min": 1001,
-   "amount_max": 15000,
-   "description": "Dividend reinvestment",
-   "filed_date": "2026-11-03",
-   "disclosure_lag_days": 14,
-   "filing_id": "20035763",
-   "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035763.pdf",
-   "first_seen": "2026-11-05"
   }
  ],
  "needs_review": [
