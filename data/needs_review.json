@@ -521,14 +521,6 @@
  },
  {
   "chamber": "House",
-  "member": "Michael T. McCaul",
-  "filed_date": "2025-12-09",
-  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221263.pdf",
-  "reason": "no readable text (probably a scanned paper filing)",
-  "first_seen": "2026-10-07"
- },
- {
-  "chamber": "House",
   "member": "Tony Wied",
   "filed_date": "2026-10-02",
   "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116361.pdf",
@@ -614,5 +606,77 @@
   "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116403.pdf",
   "reason": "no readable text (probably a scanned paper filing)",
   "first_seen": "2026-11-12"
+ },
+ {
+  "chamber": "House",
+  "member": "Tony Wied",
+  "filed_date": "2026-12-04",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116425.pdf",
+  "reason": "no readable text (probably a scanned paper filing)",
+  "first_seen": "2026-12-10"
+ },
+ {
+  "chamber": "House",
+  "member": "Harold Rogers",
+  "filed_date": "2026-12-03",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116421.pdf",
+  "reason": "no readable text (probably a scanned paper filing)",
+  "first_seen": "2026-12-10"
+ },
+ {
+  "chamber": "House",
+  "member": "Harold Rogers",
+  "filed_date": "2026-12-03",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116422.pdf",
+  "reason": "no readable text (probably a scanned paper filing)",
+  "first_seen": "2026-12-10"
+ },
+ {
+  "chamber": "House",
+  "member": "Harold Rogers",
+  "filed_date": "2026-12-03",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116423.pdf",
+  "reason": "no readable text (probably a scanned paper filing)",
+  "first_seen": "2026-12-10"
+ },
+ {
+  "chamber": "House",
+  "member": "Sam T. Liccardo",
+  "filed_date": "2026-11-30",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116426.pdf",
+  "reason": "no readable text (probably a scanned paper filing)",
+  "first_seen": "2026-12-10"
+ },
+ {
+  "chamber": "House",
+  "member": "Diana Harshbarger",
+  "filed_date": "2026-11-23",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116427.pdf",
+  "reason": "no readable text (probably a scanned paper filing)",
+  "first_seen": "2026-12-10"
+ },
+ {
+  "chamber": "House",
+  "member": "Diana Harshbarger",
+  "filed_date": "2026-11-23",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116428.pdf",
+  "reason": "no readable text (probably a scanned paper filing)",
+  "first_seen": "2026-12-10"
+ },
+ {
+  "chamber": "House",
+  "member": "Diana Harshbarger",
+  "filed_date": "2026-11-23",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116429.pdf",
+  "reason": "no readable text (probably a scanned paper filing)",
+  "first_seen": "2026-12-10"
+ },
+ {
+  "chamber": "House",
+  "member": "Diana Harshbarger",
+  "filed_date": "2026-11-23",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116430.pdf",
+  "reason": "no readable text (probably a scanned paper filing)",
+  "first_seen": "2026-12-10"
  }
 ]
