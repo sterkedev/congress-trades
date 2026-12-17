@@ -51,6 +51,396 @@
   "first_seen": "2026-12-16"
  },
  {
+  "id": "f9501316686c364e",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "AZTA",
+  "asset": "Azenta, Inc. - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-12-01",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 14,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "736bf4958f2ae3a0",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "BNS",
+  "asset": "Bank Nova Scotia Halifax Pfd 3 Ordinary Shares",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-12-01",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": "Ticker BNS CN Bloom Energy Corporation Class A",
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 14,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "e138c3de0d469951",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "BOOT",
+  "asset": "Boot Barn Holdings, Inc. Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-12-01",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 14,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "8d7a6c268327ebdf",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "COMP",
+  "asset": "Compass, Inc. Class A Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-12-01",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 14,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "2479bbcba1e831f7",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "CYTK",
+  "asset": "Cytokinetics, Incorporated - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-12-01",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 14,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "0020f41bd21d4b42",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "ETN",
+  "asset": "Shares",
+  "asset_type": "Stock",
+  "transaction": "sell_partial",
+  "transaction_date": "2026-12-01",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 14,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "1ecb8984672ee27a",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "SHAK",
+  "asset": "Shake Shack, Inc. Class A Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-12-01",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 14,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "5b67cf4a7fb3d8c1",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "DSGX",
+  "asset": "The Descartes Systems Group Inc. - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-12-01",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 14,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "70c31c8499987ce7",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "UFPI",
+  "asset": "UFP Industries, Inc. - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-12-01",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 14,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "bd9c3c5c7914fa68",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "FINMF",
+  "asset": "LEONARDO SPA ORD",
+  "asset_type": "Stock",
+  "transaction": "sell",
+  "transaction_date": "2026-11-27",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": "Ticker FNC IM Lumentum Holdings Inc. - Common",
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 18,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
   "id": "d6e560b02da04beb",
   "chamber": "Senate",
   "member": "Alan Armstrong",
@@ -78,6 +468,3216 @@
   "filing_id": "2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b",
   "filing_url": "https://efdsearch.senate.gov/search/view/ptr/2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b/",
   "first_seen": "2026-12-16"
+ },
+ {
+  "id": "c5c79433d5bcfba7",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "NVS",
+  "asset": "Novartis AG Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-23",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": "Ticker NOVN SW NVIDIA Corporation - Common Stock",
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 22,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "947f3286ff07ef54",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "PBT",
+  "asset": "PBT Land and Minerals, Inc. Class A Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-23",
+  "notification_date": "2026-12-15",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 22,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "63acab710a1a9e66",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "TDY",
+  "asset": "Teledyne Technologies Incorporated Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell_partial",
+  "transaction_date": "2026-11-23",
+  "notification_date": "2026-12-11",
+  "amount_text": "$15,001 - $50,000",
+  "amount_min": 15001,
+  "amount_max": 50000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 22,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "223645ef68c88ac9",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "UTZ",
+  "asset": "Utz Brands Inc Class A Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell",
+  "transaction_date": "2026-11-23",
+  "notification_date": "2026-12-11",
+  "amount_text": "$15,001 - $50,000",
+  "amount_min": 15001,
+  "amount_max": 50000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 22,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "d3125a79169ac4c0",
+  "chamber": "House",
+  "member": "Josh Gottheimer",
+  "bioguide_id": "G000583",
+  "in_office": true,
+  "party": "D",
+  "state": "NJ",
+  "district": 5,
+  "committees": [
+   "House Permanent Select Committee on Intelligence",
+   "House Committee on Financial Services"
+  ],
+  "subcommittees": [
+   "House Committee on Financial Services: National Security, Illicit Finance, and International Financial Institutions",
+   "House Committee on Financial Services: Digital Assets, Financial Technology, and Artificial Intelligence",
+   "House Committee on Financial Services: Capital Markets",
+   "House Permanent Select Committee on Intelligence: Defense Intelligence and Overhead Architecture",
+   "House Permanent Select Committee on Intelligence: National Security Agency and Cyber"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Permanent Select Committee on Intelligence: National Security Agency and Cyber"
+  ],
+  "owner": "Joint",
+  "ticker": "UTZ",
+  "asset": "Utz Brands Inc Class A Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell",
+  "transaction_date": "2026-11-23",
+  "notification_date": "2026-12-04",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 22,
+  "filing_id": "20037978",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "949f89875d1349cd",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "ACN",
+  "asset": "Accenture plc Class A Ordinary Shares",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "d070d8b4c613f8e7",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "AMD",
+  "asset": "Advanced Micro Devices, Inc.",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "e07cacb0d9b73550",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "ARE",
+  "asset": "Alexandria Real Estate Equities, Inc. Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell_partial",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "7869d115f29b35f1",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "APP",
+  "asset": "Applovin Corporation - Class A Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "6b0d94b312a1f3e6",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "ANET",
+  "asset": "Arista Networks, Inc. Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell_partial",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "84f0da8c84aa7ae0",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "BE",
+  "asset": "Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "087fc42ed9057730",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "CF",
+  "asset": "CF Industries Holdings, Inc. Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell_partial",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "67e1d6c6cc6ab416",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "CSCO",
+  "asset": "",
+  "asset_type": "Stock",
+  "transaction": "sell_partial",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "b0d9d89c90ffc003",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "COHR",
+  "asset": "Coherent Corp.",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "4a53d99255752056",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "COIN",
+  "asset": "Coinbase Global, Inc. - Class A Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "77a1ba7add008ed3",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "CMCSA",
+  "asset": "Comcast Corporation - Class A Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "33a094fc12b2f025",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "CRWD",
+  "asset": "CrowdStrike Holdings, Inc. - Class A Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "859f96dc93f2223f",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "DELL",
+  "asset": "Dell Technologies Inc. Class C Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "5175653748d2704e",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "EIX",
+  "asset": "",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "84236ae63b165b94",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "FDS",
+  "asset": "FactSet Research Systems Inc. Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "f5ac2f313bd3e8f2",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "FIS",
+  "asset": "Fidelity National Information Services, Inc. Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "0853adf553404b56",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "FOXA",
+  "asset": "Fox Corporation - Class A Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "3229ab7809d6d9a9",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "GIS",
+  "asset": "General Mills, Inc. Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "e4f261b63bf91dcf",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "PODD",
+  "asset": "Insulet Corporation - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "0c01f4b12f5fd23d",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "IBM",
+  "asset": "International Business Machines Corporation Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "32523dc95213eb76",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "IP",
+  "asset": "International Paper Company Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "adc4ff30a164550e",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "KLAC",
+  "asset": "KLA Corporation - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "0908287cddd72482",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "LITE",
+  "asset": "Stock",
+  "asset_type": "Stock",
+  "transaction": "sell",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "57dc1150a8ecf656",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "MRVL",
+  "asset": "Marvell Technology, Inc. - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "054dd2957e51556a",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "MRNA",
+  "asset": "Moderna, Inc. - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "f4dc1e0d9989da40",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "MOS",
+  "asset": "Mosaic Company",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "1931b254680bc67e",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "NWS",
+  "asset": "News Corporation - Class B Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "16f0fd608f2329c1",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "NVDA",
+  "asset": "",
+  "asset_type": "Stock",
+  "transaction": "sell_partial",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$15,001 - $50,000",
+  "amount_min": 15001,
+  "amount_max": 50000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "47e37c4c73b71190",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "NVDA",
+  "asset": "NVIDIA Corporation - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell_partial",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "4515c0bfc4d2ecc4",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "OKTA",
+  "asset": "Okta, Inc. - Class A Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "3b94e49c6f926d1c",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "PWR",
+  "asset": "Quanta Services, Inc. Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell_partial",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "bdec2efdc9a8b96e",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "HOOD",
+  "asset": "Robinhood Markets, Inc. - Class A Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "fe85ce07d0cf5830",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "SKYD",
+  "asset": "Skydance Corporation Class B Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "a83e47e7d5f3ff1d",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "TTWO",
+  "asset": "Take-Two Interactive Software, Inc. - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "819d10f9c6b1ec9f",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "TSLA",
+  "asset": "Tesla, Inc. - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "6e845a0549d1d734",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "VZ",
+  "asset": "Verizon Communications Inc. Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell_partial",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "f70becb10295765d",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "WFC",
+  "asset": "Wells Fargo & Company Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell_partial",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "dada5ec4495d330b",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "WDC",
+  "asset": "Western Digital Corporation - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "ba1e1f45875c286c",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "WDAY",
+  "asset": "Workday, Inc. - Class A Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell",
+  "transaction_date": "2026-11-20",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 25,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "1ddc8a9fea3529a2",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": null,
+  "asset": "California Community Choice Financing Authority Rev Bonds",
+  "asset_type": "Government security",
+  "transaction": "buy",
+  "transaction_date": "2026-11-18",
+  "notification_date": "2026-12-11",
+  "amount_text": "$250,001 - $500,000",
+  "amount_min": 250001,
+  "amount_max": 500000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 27,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "2c785191264406e5",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "KMX",
+  "asset": "CarMax Inc",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-17",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 28,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "ba3e9c6c3effe313",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "DB",
+  "asset": "Deutsche Bank AG Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-17",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": "Ticker DBK GR Eaton Corporation, PLC Ordinary",
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 28,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "2a360a0b4a06a921",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "RVTY",
+  "asset": "Revvity, Inc. Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell_partial",
+  "transaction_date": "2026-11-17",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 28,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "452fcd17af17a339",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "COO",
+  "asset": "The Cooper Companies, Inc.",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-17",
+  "notification_date": "2026-12-11",
+  "amount_text": "$15,001 - $50,000",
+  "amount_min": 15001,
+  "amount_max": 50000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 28,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "6fc89dfc52deba58",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "VLTO",
+  "asset": "Veralto Corp Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell_partial",
+  "transaction_date": "2026-11-17",
+  "notification_date": "2026-12-11",
+  "amount_text": "$15,001 - $50,000",
+  "amount_min": 15001,
+  "amount_max": 50000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 28,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "2f353a6f7b198b1c",
+  "chamber": "House",
+  "member": "William R. Timmons IV",
+  "bioguide_id": "T000480",
+  "in_office": true,
+  "party": "R",
+  "state": "SC",
+  "district": 4,
+  "committees": [
+   "House Committee on Oversight and Government Reform",
+   "House Committee on Financial Services"
+  ],
+  "subcommittees": [
+   "House Committee on Oversight and Government Reform: Military and Foreign Affairs",
+   "House Committee on Financial Services: Digital Assets, Financial Technology, and Artificial Intelligence",
+   "House Committee on Financial Services: Financial Institutions",
+   "House Committee on Oversight and Government Reform: Delivering on Government Efficiency",
+   "House Committee on Financial Services: Housing and Insurance"
+  ],
+  "leadership_roles": [
+   "Chairman, House Committee on Oversight and Government Reform: Military and Foreign Affairs"
+  ],
+  "owner": "Self",
+  "ticker": "SPCX",
+  "asset": "Space Exploration Technologies Corp. - Class A Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell",
+  "transaction_date": "2026-11-17",
+  "notification_date": "2026-11-19",
+  "amount_text": "$50,001 - $100,000",
+  "amount_min": 50001,
+  "amount_max": 100000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 28,
+  "filing_id": "20038054",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038054.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "5b9324846b6c2fca",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "HZN",
+  "asset": "Bright Horizon Energy Corporation Common Stock",
+  "asset_type": "Stock",
+  "transaction": "exchange",
+  "transaction_date": "2026-11-16",
+  "notification_date": "2026-12-11",
+  "amount_text": "$15,001 - $50,000",
+  "amount_min": 15001,
+  "amount_max": 50000,
+  "description": "Exchange of NorthWestern Energy Group, Inc. (NWE) for Bright Horizon Energy Corporation (HZN) following merger.",
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 29,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "dfefa646d1cb9662",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "CHGCF",
+  "asset": "Chugai Pharmaceutical Co Ltd Ordinary Shares",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-13",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": "Ticker 4519 JP Cisco Systems, Inc. - Common Stock",
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 32,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "12eaa42a52fa02dc",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "MRAAF",
+  "asset": "Murata Manufacturing Ordinary Shares",
+  "asset_type": "Stock",
+  "transaction": "sell",
+  "transaction_date": "2026-11-13",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": "Ticker 6981 JP National Health Investors, Inc.",
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 32,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "e8708339e32161de",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "NVDA",
+  "asset": "NVIDIA Corporation - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell_partial",
+  "transaction_date": "2026-11-13",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 32,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "6b2722d0c9a594fb",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "WUXIF",
+  "asset": "WUXI APPTEC CO REG SHS H",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-13",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": "Ticker 2359 HK YETI Holdings, Inc. Common Stock",
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 32,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "74effef707a7f7a5",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "ADBE",
+  "asset": "Adobe Inc. - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell_partial",
+  "transaction_date": "2026-11-12",
+  "notification_date": "2026-12-11",
+  "amount_text": "$15,001 - $50,000",
+  "amount_min": 15001,
+  "amount_max": 50000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 33,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "d0a98e6511a52f81",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "AEIS",
+  "asset": "Advanced Energy Industries, Inc. - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell_partial",
+  "transaction_date": "2026-11-12",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 33,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "34c67e87ae2bc68c",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "ANET",
+  "asset": "Arista Networks, Inc. Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell_partial",
+  "transaction_date": "2026-11-12",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 33,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "133076002509cd11",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "CECO",
+  "asset": "CECO Environmental Corp. - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell",
+  "transaction_date": "2026-11-12",
+  "notification_date": "2026-12-11",
+  "amount_text": "$15,001 - $50,000",
+  "amount_min": 15001,
+  "amount_max": 50000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 33,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "ef840183894b0527",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "ENPH",
+  "asset": "Enphase Energy, Inc. - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell",
+  "transaction_date": "2026-11-12",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 33,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "a103fc4915bf40c6",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "MOG.A",
+  "asset": "Moog Inc. Class A Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell_partial",
+  "transaction_date": "2026-11-12",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 33,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "09a45d618769bd3c",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "NHI",
+  "asset": "Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-12",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 33,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "71ac9323d41cae94",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "NEO",
+  "asset": "NeoGenomics, Inc. - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-12",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 33,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "6efe6163e0743368",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "DSGX",
+  "asset": "The Descartes Systems Group Inc. - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-12",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 33,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "13878ca761d9844d",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "YETI",
+  "asset": "",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-12",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 33,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "db8aacbb1f2d7268",
+  "chamber": "House",
+  "member": "Josh Gottheimer",
+  "bioguide_id": "G000583",
+  "in_office": true,
+  "party": "D",
+  "state": "NJ",
+  "district": 5,
+  "committees": [
+   "House Permanent Select Committee on Intelligence",
+   "House Committee on Financial Services"
+  ],
+  "subcommittees": [
+   "House Committee on Financial Services: National Security, Illicit Finance, and International Financial Institutions",
+   "House Committee on Financial Services: Digital Assets, Financial Technology, and Artificial Intelligence",
+   "House Committee on Financial Services: Capital Markets",
+   "House Permanent Select Committee on Intelligence: Defense Intelligence and Overhead Architecture",
+   "House Permanent Select Committee on Intelligence: National Security Agency and Cyber"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Permanent Select Committee on Intelligence: National Security Agency and Cyber"
+  ],
+  "owner": "Joint",
+  "ticker": "MSFT",
+  "asset": "Microsoft Corporation - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-11",
+  "notification_date": "2026-12-04",
+  "amount_text": "$50,001 - $100,000",
+  "amount_min": 50001,
+  "amount_max": 100000,
+  "description": "SEC ID: 49587",
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 34,
+  "filing_id": "20037978",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "b6c46a58085c4eb4",
+  "chamber": "House",
+  "member": "Josh Gottheimer",
+  "bioguide_id": "G000583",
+  "in_office": true,
+  "party": "D",
+  "state": "NJ",
+  "district": 5,
+  "committees": [
+   "House Permanent Select Committee on Intelligence",
+   "House Committee on Financial Services"
+  ],
+  "subcommittees": [
+   "House Committee on Financial Services: National Security, Illicit Finance, and International Financial Institutions",
+   "House Committee on Financial Services: Digital Assets, Financial Technology, and Artificial Intelligence",
+   "House Committee on Financial Services: Capital Markets",
+   "House Permanent Select Committee on Intelligence: Defense Intelligence and Overhead Architecture",
+   "House Permanent Select Committee on Intelligence: National Security Agency and Cyber"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Permanent Select Committee on Intelligence: National Security Agency and Cyber"
+  ],
+  "owner": "Joint",
+  "ticker": "MSFT",
+  "asset": "Microsoft Corporation - Common Stock",
+  "asset_type": "Option",
+  "transaction": "sell",
+  "transaction_date": "2026-11-11",
+  "notification_date": "2026-12-04",
+  "amount_text": "$250,001 - $500,000",
+  "amount_min": 250001,
+  "amount_max": 500000,
+  "description": "Call options; Strike price $340; Expires 2/19/2027",
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 34,
+  "filing_id": "20037978",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "5e9b9caf868e70d6",
+  "chamber": "House",
+  "member": "Josh Gottheimer",
+  "bioguide_id": "G000583",
+  "in_office": true,
+  "party": "D",
+  "state": "NJ",
+  "district": 5,
+  "committees": [
+   "House Permanent Select Committee on Intelligence",
+   "House Committee on Financial Services"
+  ],
+  "subcommittees": [
+   "House Committee on Financial Services: National Security, Illicit Finance, and International Financial Institutions",
+   "House Committee on Financial Services: Digital Assets, Financial Technology, and Artificial Intelligence",
+   "House Committee on Financial Services: Capital Markets",
+   "House Permanent Select Committee on Intelligence: Defense Intelligence and Overhead Architecture",
+   "House Permanent Select Committee on Intelligence: National Security Agency and Cyber"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Permanent Select Committee on Intelligence: National Security Agency and Cyber"
+  ],
+  "owner": "Joint",
+  "ticker": "MSFT",
+  "asset": "Microsoft Corporation - Common Stock",
+  "asset_type": "Option",
+  "transaction": "sell",
+  "transaction_date": "2026-11-11",
+  "notification_date": "2026-12-07",
+  "amount_text": "$100,001 - $250,000",
+  "amount_min": 100001,
+  "amount_max": 250000,
+  "description": "Call options; Strike price $350; Expires 3/19/2027",
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 34,
+  "filing_id": "20037978",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "9ee21f560dde9739",
+  "chamber": "House",
+  "member": "Josh Gottheimer",
+  "bioguide_id": "G000583",
+  "in_office": true,
+  "party": "D",
+  "state": "NJ",
+  "district": 5,
+  "committees": [
+   "House Permanent Select Committee on Intelligence",
+   "House Committee on Financial Services"
+  ],
+  "subcommittees": [
+   "House Committee on Financial Services: National Security, Illicit Finance, and International Financial Institutions",
+   "House Committee on Financial Services: Digital Assets, Financial Technology, and Artificial Intelligence",
+   "House Committee on Financial Services: Capital Markets",
+   "House Permanent Select Committee on Intelligence: Defense Intelligence and Overhead Architecture",
+   "House Permanent Select Committee on Intelligence: National Security Agency and Cyber"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Permanent Select Committee on Intelligence: National Security Agency and Cyber"
+  ],
+  "owner": "Joint",
+  "ticker": "MSFT",
+  "asset": "Microsoft Corporation - Common Stock",
+  "asset_type": "Option",
+  "transaction": "sell",
+  "transaction_date": "2026-11-11",
+  "notification_date": "2026-12-04",
+  "amount_text": "$15,001 - $50,000",
+  "amount_min": 15001,
+  "amount_max": 50000,
+  "description": "Call options; Strike price $350; Expires 3/19/2027",
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 34,
+  "filing_id": "20037978",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "7faeac83be4c751e",
+  "chamber": "House",
+  "member": "Josh Gottheimer",
+  "bioguide_id": "G000583",
+  "in_office": true,
+  "party": "D",
+  "state": "NJ",
+  "district": 5,
+  "committees": [
+   "House Permanent Select Committee on Intelligence",
+   "House Committee on Financial Services"
+  ],
+  "subcommittees": [
+   "House Committee on Financial Services: National Security, Illicit Finance, and International Financial Institutions",
+   "House Committee on Financial Services: Digital Assets, Financial Technology, and Artificial Intelligence",
+   "House Committee on Financial Services: Capital Markets",
+   "House Permanent Select Committee on Intelligence: Defense Intelligence and Overhead Architecture",
+   "House Permanent Select Committee on Intelligence: National Security Agency and Cyber"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Permanent Select Committee on Intelligence: National Security Agency and Cyber"
+  ],
+  "owner": "Joint",
+  "ticker": "MSFT",
+  "asset": "Microsoft Corporation - Common Stock",
+  "asset_type": "Option",
+  "transaction": "sell",
+  "transaction_date": "2026-11-11",
+  "notification_date": "2026-12-04",
+  "amount_text": "$500,001 - $1,000,000",
+  "amount_min": 500001,
+  "amount_max": 1000000,
+  "description": "Call options; Strike price $340; Expires 3/19/2027",
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 34,
+  "filing_id": "20037978",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "3a243a9e82b8920c",
+  "chamber": "House",
+  "member": "Josh Gottheimer",
+  "bioguide_id": "G000583",
+  "in_office": true,
+  "party": "D",
+  "state": "NJ",
+  "district": 5,
+  "committees": [
+   "House Permanent Select Committee on Intelligence",
+   "House Committee on Financial Services"
+  ],
+  "subcommittees": [
+   "House Committee on Financial Services: National Security, Illicit Finance, and International Financial Institutions",
+   "House Committee on Financial Services: Digital Assets, Financial Technology, and Artificial Intelligence",
+   "House Committee on Financial Services: Capital Markets",
+   "House Permanent Select Committee on Intelligence: Defense Intelligence and Overhead Architecture",
+   "House Permanent Select Committee on Intelligence: National Security Agency and Cyber"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Permanent Select Committee on Intelligence: National Security Agency and Cyber"
+  ],
+  "owner": "Joint",
+  "ticker": "MSFT",
+  "asset": "Microsoft Corporation - Common Stock",
+  "asset_type": "Option",
+  "transaction": "buy",
+  "transaction_date": "2026-11-11",
+  "notification_date": "2026-12-04",
+  "amount_text": "$250,001 - $500,000",
+  "amount_min": 250001,
+  "amount_max": 500000,
+  "description": "Call options; Strike price $340; Expires 12/18/2026",
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 34,
+  "filing_id": "20037978",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "28bd5010b2a70281",
+  "chamber": "House",
+  "member": "Josh Gottheimer",
+  "bioguide_id": "G000583",
+  "in_office": true,
+  "party": "D",
+  "state": "NJ",
+  "district": 5,
+  "committees": [
+   "House Permanent Select Committee on Intelligence",
+   "House Committee on Financial Services"
+  ],
+  "subcommittees": [
+   "House Committee on Financial Services: National Security, Illicit Finance, and International Financial Institutions",
+   "House Committee on Financial Services: Digital Assets, Financial Technology, and Artificial Intelligence",
+   "House Committee on Financial Services: Capital Markets",
+   "House Permanent Select Committee on Intelligence: Defense Intelligence and Overhead Architecture",
+   "House Permanent Select Committee on Intelligence: National Security Agency and Cyber"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Permanent Select Committee on Intelligence: National Security Agency and Cyber"
+  ],
+  "owner": "Joint",
+  "ticker": "MSFT",
+  "asset": "Microsoft Corporation - Common Stock",
+  "asset_type": "Option",
+  "transaction": "buy",
+  "transaction_date": "2026-11-11",
+  "notification_date": "2026-12-04",
+  "amount_text": "$100,001 - $250,000",
+  "amount_min": 100001,
+  "amount_max": 250000,
+  "description": "Call options; Strike price $335; Expires 12/18/2026",
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 34,
+  "filing_id": "20037978",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "f32318b5f4f5a74d",
+  "chamber": "House",
+  "member": "Josh Gottheimer",
+  "bioguide_id": "G000583",
+  "in_office": true,
+  "party": "D",
+  "state": "NJ",
+  "district": 5,
+  "committees": [
+   "House Permanent Select Committee on Intelligence",
+   "House Committee on Financial Services"
+  ],
+  "subcommittees": [
+   "House Committee on Financial Services: National Security, Illicit Finance, and International Financial Institutions",
+   "House Committee on Financial Services: Digital Assets, Financial Technology, and Artificial Intelligence",
+   "House Committee on Financial Services: Capital Markets",
+   "House Permanent Select Committee on Intelligence: Defense Intelligence and Overhead Architecture",
+   "House Permanent Select Committee on Intelligence: National Security Agency and Cyber"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Permanent Select Committee on Intelligence: National Security Agency and Cyber"
+  ],
+  "owner": "Joint",
+  "ticker": "MSFT",
+  "asset": "Microsoft Corporation - Common Stock",
+  "asset_type": "Option",
+  "transaction": "buy",
+  "transaction_date": "2026-11-11",
+  "notification_date": "2026-12-04",
+  "amount_text": "$500,001 - $1,000,000",
+  "amount_min": 500001,
+  "amount_max": 1000000,
+  "description": "Call options; Strike price $335; Expires 12/18/2026",
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 34,
+  "filing_id": "20037978",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "a5761f58be157ddd",
+  "chamber": "House",
+  "member": "Josh Gottheimer",
+  "bioguide_id": "G000583",
+  "in_office": true,
+  "party": "D",
+  "state": "NJ",
+  "district": 5,
+  "committees": [
+   "House Permanent Select Committee on Intelligence",
+   "House Committee on Financial Services"
+  ],
+  "subcommittees": [
+   "House Committee on Financial Services: National Security, Illicit Finance, and International Financial Institutions",
+   "House Committee on Financial Services: Digital Assets, Financial Technology, and Artificial Intelligence",
+   "House Committee on Financial Services: Capital Markets",
+   "House Permanent Select Committee on Intelligence: Defense Intelligence and Overhead Architecture",
+   "House Permanent Select Committee on Intelligence: National Security Agency and Cyber"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Permanent Select Committee on Intelligence: National Security Agency and Cyber"
+  ],
+  "owner": "Joint",
+  "ticker": "MSFT",
+  "asset": "Microsoft Corporation - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell",
+  "transaction_date": "2026-11-11",
+  "notification_date": "2026-12-04",
+  "amount_text": "$15,001 - $50,000",
+  "amount_min": 15001,
+  "amount_max": 50000,
+  "description": "SEC ID: 49587",
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 34,
+  "filing_id": "20037978",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "71078f85916ad977",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "BE",
+  "asset": "Bloom Energy Corporation Class A Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell_partial",
+  "transaction_date": "2026-11-09",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 36,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "9e7fe1efb5532f5e",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": null,
+  "asset": "California Community Choice Financing Authority Rev Bonds",
+  "asset_type": "Government security",
+  "transaction": "sell_partial",
+  "transaction_date": "2026-11-09",
+  "notification_date": "2026-12-11",
+  "amount_text": "$250,001 - $500,000",
+  "amount_min": 250001,
+  "amount_max": 500000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 36,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "e80656283ff0b196",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "COST",
+  "asset": "Costco Wholesale Corporation - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "buy",
+  "transaction_date": "2026-11-09",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 36,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "107b603d83bd352d",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "VRT",
+  "asset": "Vertiv Holdings, LLC Class A Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell_partial",
+  "transaction_date": "2026-11-09",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 36,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "db14115449557ac1",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "ALKT",
+  "asset": "Alkami Technology, Inc. - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell",
+  "transaction_date": "2026-11-05",
+  "notification_date": "2026-12-11",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 40,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "cea813e76bb6be46",
+  "chamber": "House",
+  "member": "Josh Gottheimer",
+  "bioguide_id": "G000583",
+  "in_office": true,
+  "party": "D",
+  "state": "NJ",
+  "district": 5,
+  "committees": [
+   "House Permanent Select Committee on Intelligence",
+   "House Committee on Financial Services"
+  ],
+  "subcommittees": [
+   "House Committee on Financial Services: National Security, Illicit Finance, and International Financial Institutions",
+   "House Committee on Financial Services: Digital Assets, Financial Technology, and Artificial Intelligence",
+   "House Committee on Financial Services: Capital Markets",
+   "House Permanent Select Committee on Intelligence: Defense Intelligence and Overhead Architecture",
+   "House Permanent Select Committee on Intelligence: National Security Agency and Cyber"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Permanent Select Committee on Intelligence: National Security Agency and Cyber"
+  ],
+  "owner": "Joint",
+  "ticker": "CBZ",
+  "asset": "CBIZ, Inc. Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell",
+  "transaction_date": "2026-11-03",
+  "notification_date": "2026-12-04",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 42,
+  "filing_id": "20037978",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "ebde264b2b6e7f45",
+  "chamber": "House",
+  "member": "Gilbert Ray Cisneros, Jr.",
+  "bioguide_id": "C001123",
+  "in_office": true,
+  "party": "D",
+  "state": "CA",
+  "district": 31,
+  "committees": [
+   "House Committee on Armed Services",
+   "House Committee on Small Business"
+  ],
+  "subcommittees": [
+   "House Committee on Small Business: Contracting and Infrastructure",
+   "House Committee on Small Business: Oversight, Investigations, and Regulations",
+   "House Committee on Armed Services: Intelligence and Special Operations",
+   "House Committee on Armed Services: Military Personnel"
+  ],
+  "leadership_roles": [
+   "Ranking Member, House Committee on Small Business: Contracting and Infrastructure"
+  ],
+  "owner": "Self",
+  "ticker": "SUPN",
+  "asset": "Supernus, Inc. - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "exchange",
+  "transaction_date": "2026-11-02",
+  "notification_date": "2026-12-11",
+  "amount_text": "$15,001 - $50,000",
+  "amount_min": 15001,
+  "amount_max": 50000,
+  "description": "Exchange of Supernus Pharmaceuticals Inc. for Supernus Inc. following merger.",
+  "filed_date": "2026-12-15",
+  "disclosure_lag_days": 43,
+  "filing_id": "20038026",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+  "first_seen": "2026-12-17"
  },
  {
   "id": "7068ef9a8f4470e5",
