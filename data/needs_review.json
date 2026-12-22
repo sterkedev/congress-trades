@@ -662,5 +662,45 @@
   "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116437.pdf",
   "reason": "no readable text (probably a scanned paper filing)",
   "first_seen": "2026-12-12"
+ },
+ {
+  "chamber": "House",
+  "member": "David Kustoff",
+  "filed_date": "2026-12-16",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116452.pdf",
+  "reason": "no readable text (probably a scanned paper filing)",
+  "first_seen": "2026-12-22"
+ },
+ {
+  "chamber": "House",
+  "member": "Diana Harshbarger",
+  "filed_date": "2026-12-14",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116446.pdf",
+  "reason": "no readable text (probably a scanned paper filing)",
+  "first_seen": "2026-12-22"
+ },
+ {
+  "chamber": "House",
+  "member": "Diana Harshbarger",
+  "filed_date": "2026-12-14",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116447.pdf",
+  "reason": "no readable text (probably a scanned paper filing)",
+  "first_seen": "2026-12-22"
+ },
+ {
+  "chamber": "House",
+  "member": "Diana Harshbarger",
+  "filed_date": "2026-12-14",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116448.pdf",
+  "reason": "no readable text (probably a scanned paper filing)",
+  "first_seen": "2026-12-22"
+ },
+ {
+  "chamber": "House",
+  "member": "Nicole Malliotakis",
+  "filed_date": "2026-12-14",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116449.pdf",
+  "reason": "no readable text (probably a scanned paper filing)",
+  "first_seen": "2026-12-22"
  }
 ]
