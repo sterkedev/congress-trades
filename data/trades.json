@@ -1,5 +1,39 @@
 [
  {
+  "id": "12654f11ebb29c74",
+  "chamber": "House",
+  "member": "Dwight Evans",
+  "bioguide_id": "E000296",
+  "in_office": true,
+  "party": "D",
+  "state": "PA",
+  "district": 3,
+  "committees": [
+   "House Committee on Ways and Means"
+  ],
+  "subcommittees": [
+   "House Committee on Ways and Means: Health",
+   "House Committee on Ways and Means: Work and Welfare"
+  ],
+  "leadership_roles": [],
+  "owner": "Self",
+  "ticker": "NVDA",
+  "asset": "NVIDIA Corporation - Common Stock",
+  "asset_type": "Stock",
+  "transaction": "sell",
+  "transaction_date": "2026-12-11",
+  "notification_date": "2026-12-14",
+  "amount_text": "$1,001 - $15,000",
+  "amount_min": 1001,
+  "amount_max": 15000,
+  "description": null,
+  "filed_date": "2026-12-23",
+  "disclosure_lag_days": 12,
+  "filing_id": "20038106",
+  "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf",
+  "first_seen": "2026-12-25"
+ },
+ {
   "id": "ab6bb3c642a4ad02",
   "chamber": "House",
   "member": "Lucy McBath",
