@@ -1,10 +1,10 @@
 {
  "last_run": {
-  "run_at": "2026-12-25T13:56:28+00:00",
+  "run_at": "2026-12-26T13:15:54+00:00",
   "errors": [],
   "house": {
-   "filings": 1,
-   "trades": 1,
+   "filings": 0,
+   "trades": 0,
    "download_failures": 0,
    "backlog": 0
   },
@@ -17,6 +17,13 @@
   "status": "ok"
  },
  "history": [
+  {
+   "run_at": "2026-12-26T13:15:54+00:00",
+   "status": "ok",
+   "house_trades": 0,
+   "senate_trades": 0,
+   "errors": 0
+  },
   {
    "run_at": "2026-12-25T13:56:28+00:00",
    "status": "ok",
@@ -218,13 +225,6 @@
    "status": "ok",
    "house_trades": 24,
    "senate_trades": 3,
-   "errors": 0
-  },
-  {
-   "run_at": "2026-11-25T17:18:22+00:00",
-   "status": "ok",
-   "house_trades": 1,
-   "senate_trades": 0,
    "errors": 0
   }
  ]

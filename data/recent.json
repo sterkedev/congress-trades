@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:56:44+00:00",
+ "generated_at": "2026-12-26T13:16:10+00:00",
  "window_days": 30,
  "note": "Trades whose filing became public in the window (filed_date). Member party, state and committee seats are in 'members', keyed by trade.member.",
  "members": {
@@ -893,37 +893,6 @@
    "leadership_roles": [
     "Ranking Member, Senate Committee on Commerce, Science, and Transportation: Consumer Protection, Technology, and Data Privacy",
     "Ranking Member, Senate Committee on Health, Education, Labor, and Pensions: Employment and Workplace Safety"
-   ]
-  },
-  "Rand Paul": {
-   "bioguide_id": "P000603",
-   "chamber": "Senate",
-   "in_office": true,
-   "party": "R",
-   "state": "KY",
-   "district": null,
-   "committees": [
-    "Senate Committee on Foreign Relations",
-    "Senate Committee on Health, Education, Labor, and Pensions",
-    "Senate Committee on Homeland Security and Governmental Affairs",
-    "Senate Committee on Small Business and Entrepreneurship"
-   ],
-   "subcommittees": [
-    "Senate Committee on Foreign Relations: Africa and Global Health Policy",
-    "Senate Committee on Foreign Relations: Europe and Regional Security Cooperation",
-    "Senate Committee on Foreign Relations: Multilateral International Development, Multilateral Institutions, and International Economic, Energy, and Environmental Policy",
-    "Senate Committee on Foreign Relations: State Department and USAID Management, International Operations, and Bilateral International Development",
-    "Senate Committee on Health, Education, Labor, and Pensions: Education and the American Family",
-    "Senate Committee on Health, Education, Labor, and Pensions: Primary Health and Retirement Security",
-    "Senate Committee on Homeland Security and Governmental Affairs: Permanent Subcommittee on Investigations",
-    "Senate Committee on Homeland Security and Governmental Affairs: Disaster Management, District of Columbia, and Census",
-    "Senate Committee on Homeland Security and Governmental Affairs: Border Management, Federal Workforce, and Regulatory Affairs"
-   ],
-   "leadership_roles": [
-    "Chairman, Senate Committee on Homeland Security and Governmental Affairs",
-    "Ex Officio, Senate Committee on Homeland Security and Governmental Affairs: Permanent Subcommittee on Investigations",
-    "Ex Officio, Senate Committee on Homeland Security and Governmental Affairs: Disaster Management, District of Columbia, and Census",
-    "Ex Officio, Senate Committee on Homeland Security and Governmental Affairs: Border Management, Federal Workforce, and Regulatory Affairs"
    ]
   }
  },
@@ -73545,69 +73514,6 @@
    "filing_id": "20036857",
    "filing_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036857.pdf",
    "first_seen": "2026-12-02"
-  },
-  {
-   "id": "f2e5830ccc9ce036",
-   "chamber": "Senate",
-   "member": "Rand Paul",
-   "owner": "Self",
-   "ticker": "NVDA",
-   "asset": "NVIDIA Corporation - Common Stock",
-   "asset_type": "Stock",
-   "transaction": "buy",
-   "transaction_date": "2026-11-09",
-   "notification_date": null,
-   "amount_text": "$1,001 - $15,000",
-   "amount_min": 1001,
-   "amount_max": 15000,
-   "description": null,
-   "filed_date": "2026-11-25",
-   "disclosure_lag_days": 16,
-   "filing_id": "99dc7269-2f99-4c8b-8d0c-a3a91328af84",
-   "filing_url": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "347fcd217a23aa58",
-   "chamber": "Senate",
-   "member": "Rand Paul",
-   "owner": "Self",
-   "ticker": "NVDA",
-   "asset": "NVIDIA Corporation - Common Stock",
-   "asset_type": "Stock",
-   "transaction": "buy",
-   "transaction_date": "2026-11-07",
-   "notification_date": null,
-   "amount_text": "$1,001 - $15,000",
-   "amount_min": 1001,
-   "amount_max": 15000,
-   "description": null,
-   "filed_date": "2026-11-25",
-   "disclosure_lag_days": 18,
-   "filing_id": "99dc7269-2f99-4c8b-8d0c-a3a91328af84",
-   "filing_url": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "1387e91039621ff5",
-   "chamber": "Senate",
-   "member": "Rand Paul",
-   "owner": "Self",
-   "ticker": "NVDA",
-   "asset": "NVIDIA Corporation - Common Stock",
-   "asset_type": "Stock",
-   "transaction": "buy",
-   "transaction_date": "2026-11-05",
-   "notification_date": null,
-   "amount_text": "$1,001 - $15,000",
-   "amount_min": 1001,
-   "amount_max": 15000,
-   "description": null,
-   "filed_date": "2026-11-25",
-   "disclosure_lag_days": 20,
-   "filing_id": "99dc7269-2f99-4c8b-8d0c-a3a91328af84",
-   "filing_url": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/",
-   "first_seen": "2026-11-26"
   }
  ],
  "needs_review": [
