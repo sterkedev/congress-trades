@@ -1,22 +1,31 @@
 {
  "last_run": {
-  "run_at": "2026-12-31T14:39:03+00:00",
-  "errors": [],
+  "run_at": "2027-01-01T15:02:36+00:00",
+  "errors": [
+   "House index 2027: TransientError: GET https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2027FD.zip failed: HTTP 404"
+  ],
   "house": {
+   "filings": 1,
+   "trades": 1,
+   "download_failures": 0,
+   "backlog": 0
+  },
+  "senate": {
    "filings": 0,
    "trades": 0,
    "download_failures": 0,
    "backlog": 0
   },
-  "senate": {
-   "filings": 1,
-   "trades": 41,
-   "download_failures": 0,
-   "backlog": 0
-  },
-  "status": "ok"
+  "status": "partial"
  },
  "history": [
+  {
+   "run_at": "2027-01-01T15:02:36+00:00",
+   "status": "partial",
+   "house_trades": 1,
+   "senate_trades": 0,
+   "errors": 1
+  },
   {
    "run_at": "2026-12-31T14:39:03+00:00",
    "status": "ok",
@@ -218,13 +227,6 @@
    "status": "ok",
    "house_trades": 67,
    "senate_trades": 9,
-   "errors": 0
-  },
-  {
-   "run_at": "2026-12-02T02:47:12+00:00",
-   "status": "ok",
-   "house_trades": 4,
-   "senate_trades": 0,
    "errors": 0
   }
  ]
